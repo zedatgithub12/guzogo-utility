@@ -1,0 +1,28 @@
+[?9001h[?1004h[?25l[2J[m[2;1H> guzogo@0.1.0 build D:\ELST\cbe-utilities\apps\guzogo
+> next build[5;1H]0;C:\WINDOWS\system32\cmd.exe[?25h   [38;2;173;127;168m[1m▲ Next.js 15.1.11
+[?25l[m   - Environments: .env[8;1H[?25h [37m[1m [m Creating an optimized production build ...
+ [32m[1m✓[m Compiled successfully
+ [37m[1m [m Linting and checking validity of types  [36m.[?25l[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m[K[99C [37m[1m [m Linting and checking validity of types  [36m..[m[K[99C [37m[1m [m Linting and checking validity of types  [36m...[m[K[99C [37m[1m [m Linting and checking validity of types  [36m.[m ⨯ ESLint: Converting circular structure to JSON     --
+[9;99H-> starting at object with constructor 'Object'     |     property 'configs' -> object with construc
+[9;99Hctor 'Object'     |     property 'flat' -> object with constructor 'Object'     |     ...     |     
+[9;99H property 'plugins' -> object with constructor 'Object'     --- property 'react' closes the circle R
+[9;99HReferenced from:[84C
+[99C [32m[1m✓[m Linting and checking validity of types[K[?25h
+ [37m[1m [m Collecting page data  [36m.[K[?25l[73C[m[K[99C [37m[1m [m Collecting page data  [36m..[m[K[99C [37m[1m [m Collecting page data  [36m...[m[K[99C [37m[1m [m Collecting page data  [36m.[m[K[99C [32m[1m✓[m Collecting page data    [?25h
+[?25l [37m[1m [m Generating static pages (0/6)  [36m[    ][m[K[99C [37m[1m [m Generating static pages (0/6)  [36m[=   ][m[K[99C [37m[1m [m Generating static pages (2/6)  [36m[==  ][m[K[99C [32m[1m✓[m Generating static pages (6/6)[?25h
+[?25l [37m[1m [m Finalizing page optimization  [36m. [37m[1m [m Collecting build traces  [36m.[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [37m[1m [m Collecting build traces  [36m...[K[68C[m[K[99C [37m[1m [m Collecting build traces  [36m.[K[70C[m[K[99C [37m[1m [m Collecting build traces  [36m..[K[69C[m[K[99C [32m[1m✓[m Collecting build traces    [?25h
+ [32m[1m✓[m Finalizing page optimization[K
+
+[4mRoute (app)[24m[30X[4m[30CSize[24m     [4mFirst Load JS[24m[K
+┌ ○ /                                    2.12 kB[37m[1m[9C108 kB[m[K
+├ ○ /_not-found                          977 B[37m[1m[11C107 kB[m[K
+└ ○ /bill-detail                         1.25 kB[37m[1m[9C107 kB[m[K
++ First Load JS shared by all[37m[1m[12C106 kB[m[K
+  ├ chunks/307-ab3d9f65ae62d95b.js       50.5 kB
+  ├ chunks/8690aa58-f0aee3cf98860f67.js  52.9 kB
+  └ other shared chunks (total)          2.08 kB
+
+
+○  (Static)  prerendered as static content
+
+[?9001l[?1004l
