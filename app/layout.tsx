@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: "CBE Utilities",
 };
 
-//DEV GUZOGO 4 
+//DEV GUZOGO FIVE
 export default function RootLayout({
   children,
 }: Readonly<{
