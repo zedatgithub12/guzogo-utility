@@ -36,6 +36,7 @@ const TextInput: React.FC<TextInputProps> = ({
   hasError,
   ...props
 }) => {
+  //eslint-disable-next-line
   const [field, meta, helpers] = useField(props.name);
 
   const { activeTheme } = useTheme();

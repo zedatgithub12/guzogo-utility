@@ -2,8 +2,8 @@
 
 import { useQueryData } from "@/store/query-data.store";
 import { themeProps, useTheme } from "@/store/theme.store";
-import { useEffect, useRef } from "react";
-import VConsole from "vconsole";
+import { useEffect } from "react";
+// import VConsole from "vconsole";
 
 const Layout = ({ children }: { children: React.ReactNode }) => {
   const { setActiveTheme } = useTheme();
@@ -12,6 +12,7 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
   // const vConsoleRef = useRef<VConsole | null>(null);
 
   useEffect(() => {
+    //eslint-disable-next-line
     const utility = (window as any)?.cbebanksuperapp?.getUtility();
 
     if (utility?.utility) {
@@ -23,7 +24,7 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
     }
 
     // vConsoleRef.current = new VConsole();
-    new VConsole();
+    // new VConsole();
 
     // return () => {
     //   vConsoleRef.current?.destroy();
@@ -32,6 +33,7 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
   }, [setActiveTheme, setUtilityData]);
 
   useEffect(() => {
+    //eslint-disable-next-line
     const app = (window as any)?.cbebanksuperapp;
 
     if (!app?.onThemeChange) return;
